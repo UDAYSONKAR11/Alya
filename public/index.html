@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Alya | Dubai Luxury Real Estate Concierge</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="shell">
+      <header class="hero">
+        <div>
+          <p class="eyebrow">Alya Concierge</p>
+          <h1>Dubai luxury property advisory, powered by AI.</h1>
+          <p class="subtitle">
+            Qualify buyers instantly, schedule elite consultations, and collect consultation deposits.
+          </p>
+        </div>
+        <div class="card">
+          <h2>Concierge Deposit</h2>
+          <p>Secure a private session with our investment desk.</p>
+          <button id="pay-button">Pay AED 500</button>
+          <p class="fine">Refundable within 7 days.</p>
+        </div>
+      </header>
+
+      <main>
+        <section class="chat">
+          <div class="chat-header">
+            <h2>Meet Alya</h2>
+            <p>Your senior luxury real estate consultant.</p>
+          </div>
+          <div id="chat-window" class="chat-window"></div>
+          <form id="chat-form" class="chat-form">
+            <input
+              id="chat-input"
+              type="text"
+              placeholder="Tell Alya what you are looking for..."
+              autocomplete="off"
+              required
+            />
+            <button type="submit">Send</button>
+          </form>
+        </section>
+
+        <section class="details">
+          <h2>How it works</h2>
+          <ol>
+            <li>Share your property goals.</li>
+            <li>Alya qualifies your brief and proposes options.</li>
+            <li>Book a private consultation instantly.</li>
+          </ol>
+        </section>
+      </main>
+    </div>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
